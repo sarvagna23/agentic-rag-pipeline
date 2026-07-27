@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+langchain
+langchain-anthropic
+langgraph
+pinecone-client
+sentence-transformers
+kafka-python
+python-dotenv
+pydantic
+pytest
+httpx
